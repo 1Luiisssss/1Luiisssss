@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Ezrynnn" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./banner-light.png" />
+    <img alt="Ezrynnn" src="./banner.png" width="100%" />
+  </picture>
 </p>
 
 <p align="center">Web Designer &amp; Developer · Trader</p>
@@ -8,8 +12,7 @@
 
 ### About
 
-<!-- Optional side illustration: upload side-art.png to the root of this repo and uncomment -->
-<!-- <img align="right" width="210" src="./side-art.png" alt="Ezrynnn" /> -->
+<img align="right" width="230" src="./side-art.png" alt="Ezrynnn terminal" />
 
 I design and build websites, small tools, and Discord bots — mostly splitting my time between visual design, front-end work, and technical Minecraft projects.
 
@@ -17,7 +20,7 @@ Outside of client work and **[vejar.me](https://vejar.me/)**, I spend time model
 
 I prefer clear layouts, simple code, and things that work well without unnecessary noise.
 
-<!-- <br clear="right"/> -->
+<br clear="right" />
 
 ---
 
@@ -41,4 +44,18 @@ I prefer clear layouts, simple code, and things that work well without unnecessa
 
 <p align="left">
   <a href="https://gsap.com/" title="GSAP"><img src="https://cdn.simpleicons.org/gsap/0AE448" width="40" height="40" alt="GSAP" /></a>&#160;&#160;<a href="https://discordpy.readthedocs.io/" title="discord.py"><img src="https://cdn.simpleicons.org/discord/5865F2" width="32" height="32" alt="Discord" /><img src="https://cdn.simpleicons.org/python/FFD43B" width="30" height="30" alt="Python" /></a>&#160;&#160;<a href="https://www.blockbench.net/" title="Blockbench"><img src="https://raw.githubusercontent.com/JannisX11/blockbench/master/icon.png" width="42" height="42" alt="Blockbench" /></a>&#160;&#160;<a href="https://fabricmc.net/" title="Fabric"><img src="https://raw.githubusercontent.com/FabricMC/fabric-loader/HEAD/src/main/resources/assets/fabricloader/icon.png" width="42" height="42" alt="Fabric" /></a>
+</p>
+
+---
+
+### Activity
+
+<p align="center">
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=1Luiisssss&theme=dark&hide_border=true&background=0D1117&ring=8B949E&fire=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak" />
+  &#160;
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=1Luiisssss&theme=github_dark" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=1Luiisssss&theme=github_dark" width="100%" alt="GitHub Profile Summary" />
 </p>
