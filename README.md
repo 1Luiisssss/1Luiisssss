@@ -1,9 +1,8 @@
-<!-- Optional banner: upload banner.png to the root of this repo and uncomment -->
-<!-- <p align="center"><img src="./banner.png" width="100%" alt="Ezrynnn" /></p> -->
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Ezrynnn" />
+</p>
 
-# Ezrynnn
-
-Web Designer & Developer · Trader
+<p align="center">Web Designer &amp; Developer · Trader</p>
 
 ---
 
